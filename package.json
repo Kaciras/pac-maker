@@ -36,12 +36,12 @@
 		"compile": "tsc"
 	},
 	"dependencies": {
-		"@kaciras/deasync": "^1.1.0",
+		"@kaciras/deasync": "^1.2.4",
 		"@kaciras/utilities": "^1.1.0",
 		"cli-progress": "^3.12.0",
 		"esbench": "^0.8.1",
 		"ini": "^7.0.0",
-		"undici": "^8.12.3"
+		"undici": "^8.12.4"
 	},
 	"devDependencies": {
 		"@jest/globals": "^30.5.2",
@@ -50,11 +50,11 @@
 		"@kaciras/eslint-config-typescript": "^3.4.2",
 		"@stryker-mutator/core": "^10.1.1",
 		"@stryker-mutator/jest-runner": "^10.1.1",
-		"@swc/core": "1.16.20",
+		"@swc/core": "1.16.22",
 		"@swc/jest": "^0.2.39",
 		"@types/cli-progress": "^3.11.6",
 		"@types/ini": "^4.1.1",
-		"eslint": "^10.13.0",
+		"eslint": "^10.14.0",
 		"jest": "^30.5.2",
 		"mockttp": "^4.6.5",
 		"typescript": "^7.0.2",
