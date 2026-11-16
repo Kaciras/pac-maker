@@ -54,7 +54,7 @@
 		"@swc/jest": "^0.2.39",
 		"@types/cli-progress": "^3.11.6",
 		"@types/ini": "^4.1.1",
-		"eslint": "^10.14.0",
+		"eslint": "^10.15.0",
 		"jest": "^30.5.2",
 		"mockttp": "^4.6.5",
 		"typescript": "^7.0.2",
